@@ -14,7 +14,7 @@ We use Discussions for:
 
 ## 💬 Community Chat (Synchronous)
 For real-time communication, casual hanging out, or rapid-fire debugging sessions, we invite all contributors, maintainers, and users to join our official communication server:
-- 👉 **[Join the eOzka Discord Server](https://discord.gg/[Your-Discord-Invite-Link])**
+- 👉 **[Join the eOzka Discord Server](https://discord.gg/yPtqPT9E8T)**
 
 When joining the Discord, please ensure your nickname matches (or closely resembles) your GitHub handle so we know who you are!
 

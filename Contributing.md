@@ -35,13 +35,12 @@ All eOzka projects follow a strict Fork-and-Pull model. This is standard in the 
    git checkout -b fix/resolve-null-pointer-exception
    ```
 5. **Write Your Code!** (Don't forget to follow our [[Style Guide]]).
-6. **Sign the CLA**: Ensure you have signed the [eOzka Contributor License Agreement](https://[Link-To-Your-CLA-If-Applicable]). We cannot merge unauthorized code.
-7. **Commit & Push:** Write clear, descriptive commit messages.
+6. **Commit & Push:** Write clear, descriptive commit messages.
    ```bash
    git commit -m "feat: implemented the new user login screen UI"
    git push origin feat/add-user-login-screen
    ```
-8. **Open a Pull Request:** Go back to the original eOzka repository on GitHub, and you'll see a green button to open a Pull Request. Fill out the PR template completely!
+7. **Open a Pull Request:** Go back to the original eOzka repository on GitHub, and you'll see a green button to open a Pull Request. Fill out the PR template completely!
 
 ---
 

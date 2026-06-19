@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eOzkull/.github/main/profile/Assets/eOzka-Monogram.svg" width="80" alt="eOzka Monogram" />
+</p>
+
 # 🚀 Getting Started with eOzka
 
 Welcome to the **eOzka Organization**! Whether you are a seasoned software engineer looking to contribute to our core libraries, or a student looking for your very first open-source PR, we are thrilled to have you here. 

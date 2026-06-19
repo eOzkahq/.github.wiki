@@ -1,4 +1,4 @@
-# 🧘 Stress Calculator
+# 🧘 Project Stress Calculator
 
 **Repository:** [Stress-Calculator](https://github.com/eOzkull/Stress-Calculator)  
 **Status:** Active 🟢  
@@ -6,20 +6,26 @@
 **Visibility:** `Public` 🌍
 
 ## 📖 Overview
-Stress Calculator is a specialized Flutter-based health-tech framework designed for real-time stress risk assessment using physiological data points. The goal of this application is to give users actionable insights into their stress levels throughout the day by parsing complex health metrics.
+**Project Stress Calculator** is a specialized, mobile-native health-tech framework designed to perform real-time stress risk assessment and biometric analysis. Serving as an early vanguard of eOzka's healthcare and wellness tracks, the platform ingests physiological metrics to compute operational stress scores, delivering localized, actionable insights directly to the user.
+
+## ⚙️ Inner Workings & Core Architecture
+The system is architected around three foundational layers:
+1. **Biometric Ingestion Pipeline:** Integrates with local device sensors and health APIs (e.g., Apple HealthKit, Google Fit) to collect high-fidelity heart rate variability (HRV), activity logs, and qualitative biometric data.
+2. **Local-First Processing Core:** All calculations are performed on-device. This local-first architecture ensures that highly sensitive biometric and health data remains encrypted on the user's hardware, fully satisfying eOzka's strict data privacy mandates.
+3. **Operational Risk Assessment Engine:** A proprietary algorithm correlates raw physiological trends against user-defined baselines to output a normalized stress/readiness score (from 0 to 100).
 
 ## 💡 Why Use This Project?
-- **Benefit 1:** Rapid compilation to natively running mobile applications using Flutter.
-- **Benefit 2:** Privacy-first architecture that strictly handles personal physiological data locally.
-- **Benefit 3:** Built using the eOzka standard `ZenithTheme` for immediate visual polish.
+- **High-Performance Cross-Platform Compilation:** Built on the Flutter SDK, enabling identical, high-fidelity native binaries for both iOS and Android.
+- **Biometric Data Sovereignty:** Local-only computing model ensures zero cloud database exposure for user biometrics.
+- **Standardized UI Framework:** Uses eOzka's shared `ZenithTheme` styling tokens for premium, responsive layouts.
 
 ## 🚀 Getting Started
-To get this project running on your local machine:
+To configure a local development environment for testing and execution:
 
 ### Prerequisites
-* Flutter SDK
-* Dart
-* Android Studio or Xcode for emulator testing
+* Flutter SDK (LTS Channel)
+* Dart SDK
+* Android Studio (Android emulator) or Xcode (iOS simulator)
 
 ### Installation
 ```bash
@@ -29,17 +35,15 @@ flutter pub get
 ```
 
 ### Running Locally
+To compile and boot the application on a connected device or emulator:
 ```bash
 flutter run
 ```
 
 ## 🤝 How You Can Contribute
-We actively welcome community contributions! This project specifically needs assistance in the following areas:
+We welcome contributions to our public healthcare repository. Key development targets include:
+- [ ] **Algorithm Optimization:** Refining the mathematical models for heart rate variability parsing.
+- [ ] **Visualization Upgrades:** Expanding the dashboard with detailed time-series charts.
+- [ ] **Cross-Platform Sensor Access:** Stabilizing raw background sensor polling across newer iOS and Android builds.
 
-### Active Needs
-- [ ] **Tests:** We need help writing unit tests for the core stress calculation algorithms to ensure mathematical accuracy.
-- [ ] **UI/UX:** Designers needed to refine the dashboard data visualization graphs.
-- [ ] **Docs:** Help with in-code documentation using standard Dart doc comments.
-
-### Guidelines
-Before submitting a Pull Request, please read our [[Contributing]] guide and ensure your code follows the [[Style Guide]].
+Before submitting code, please review the [[Contributing]] guidelines and ensure strict alignment with the [[Style Guide]].
